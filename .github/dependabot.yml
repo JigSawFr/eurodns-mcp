@@ -77,3 +77,17 @@ updates:
       # keeps the review surface to what actually ships.
       development:
         dependency-type: development
+      # The @modelcontextprotocol packages are released together and must stay aligned: ungrouped,
+      # Dependabot opens one pull request per package, several of them superseded by the time
+      # they are reviewed (PRs #114/#115/#129/#135 all targeted the same pair of packages).
+      # Development ones stay in `development` above, which is declared first and so wins.
+      mcp-sdk:
+        patterns:
+          - '@modelcontextprotocol/*'
+      # Remaining production dependencies: patch and minor updates arrive as a single pull
+      # request. Majors still come alone, since those are the ones worth reading.
+      production:
+        dependency-type: production
+        update-types:
+          - minor
+          - patch
