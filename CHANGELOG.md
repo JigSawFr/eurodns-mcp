@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.0](https://github.com/JigSawFr/eurodns-mcp/compare/v0.11.0...v0.12.0) (2026-12-02)
+
+
+### Features
+
+* serve the ACME SSL subscriptions the OpenAPI document added, as an acme_ssl area ([#102](https://github.com/JigSawFr/eurodns-mcp/issues/102)) ([e4f2e7d](https://github.com/JigSawFr/eurodns-mcp/commit/e4f2e7d9cd774f9c340a3f1a1a2f6602c8968c6d)), closes [#94](https://github.com/JigSawFr/eurodns-mcp/issues/94)
+
 ## [0.11.0](https://github.com/JigSawFr/eurodns-mcp/compare/v0.10.0...v0.11.0) (2026-09-08)
 
 
